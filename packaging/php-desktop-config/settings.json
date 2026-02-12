@@ -1,0 +1,35 @@
+{
+    "application": {
+        "name": "Barangay Documents Manager",
+        "start_url": "http://localhost/index.php",
+        "web_server": {
+            "listen_on": ["127.0.0.1", 8080],
+            "www_directory": "../../public"
+        }
+    },
+    "chrome": {
+        "log_file": "debug.log",
+        "log_severity": "info",
+        "cache_path": "cache",
+        "command_line_switches": {
+            "disable-web-security": false,
+            "enable-media-stream": false
+        }
+    },
+    "window": {
+        "title": "Barangay Documents Manager",
+        "icon": "icon.ico",
+        "default_size": [1280, 800],
+        "minimum_size": [1024, 600],
+        "maximum_size": [0, 0],
+        "disable_maximize_button": false,
+        "center_on_screen": true,
+        "start_maximized": false,
+        "start_fullscreen": false
+    },
+    "popup_window": {
+        "allow_multiple_windows": true,
+        "default_size": [800, 600]
+    }
+}
+
